@@ -1,5 +1,5 @@
 # Hospital_Management_System
-This project is created by [me](https://github.com/mtf-samee) and [Mayen Shahriar Kabir](https://github.com/Mayen-Shahriar-Kabir)
+This project is created by [Mayen Shahriar Kabir](https://github.com/Mayen-Shahriar-Kabir) and [me](https://github.com/mtf-samee)
 #### INTRO
 Just a basic web app to manage employees, reports, appointments, patients and staffs in a hospital.  
 Nothing too fancy.  
